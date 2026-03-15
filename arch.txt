@@ -1,0 +1,53 @@
+Architecture
+   ↓
+Data ingestion
+   ↓
+Preprocessing
+   ↓
+Feature engineering
+   ↓
+Model design
+   ↓
+Training
+   ↓
+Evaluation
+   ↓
+Prediction
+   ↓
+Dashboard
+   ↓
+Deployment
+
+//////////////////////////////////////////////////////////////////////////////////////////
+
+stockmrkt/
+├── data/
+│   ├── raw/                 
+│   └── processed/           
+├── notebooks/               
+├── models/                  
+├── src/                     
+│   ├── __init__.py
+│   ├── data/                
+│   │   ├── __init__.py
+│   │   ├── fetch.py
+│   │   └── preprocess.py
+│   ├── features/            
+│   │   ├── __init__.py
+│   │   └── build_features.py
+│   ├── models/              
+│   │   ├── __init__.py
+│   │   ├── lstm_model.py
+│   │   ├── train.py
+│   │   └── evaluate.py
+│   └── utils/               
+│       ├── __init__.py
+│       └── logger.py
+├── dashboard/               
+│   ├── __init__.py
+│   ├── app.py               
+│   └── components/          
+├── config/                  
+│   └── config.yaml          
+├── requirements.txt         
+└── README.md                

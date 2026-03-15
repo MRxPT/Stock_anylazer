@@ -1,0 +1,222 @@
+1.Project Architecture
+
+You are a senior machine learning architect.
+
+Design the complete folder structure for a production-ready AI stock price prediction system using Python.
+
+Requirements:
+
+* The project must be modular and scalable.
+* Separate data processing, model training, prediction logic, and dashboard code.
+* Include directories for data, notebooks, models, source code, and dashboard.
+
+Output:
+
+1. Complete project folder structure
+2. Description of each folder and file
+3. Explanation of the system architecture
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+2.Data Collection Module
+
+You are a senior Python data engineer.
+
+Write a production-ready Python module called data_loader.py that downloads historical stock data from Yahoo Finance using the yfinance library.
+
+Requirements:
+
+* Fetch at least 5 years of daily stock data
+* Fields must include Open, High, Low, Close, Volume
+* Save the dataset as CSV inside the data folder
+* Add proper error handling
+* Add logging messages
+* Make the module reusable
+
+Output:
+Provide full Python code for data_loader.py.
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+3.Data Preprocessing 
+
+You are a machine learning engineer.
+
+Write a Python module called preprocessing.py.
+
+This module must:
+
+* Load the stock dataset
+* Handle missing values
+* Normalize the data using MinMaxScaler
+* Convert time series data into sequences for LSTM
+* Split dataset into training and testing sets
+
+Output:
+Provide clean production-ready Python code.
+
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+4.Feature Engineering
+
+You are a financial data scientist.
+
+Create a Python module called feature_engineering.py.
+
+Generate the following technical indicators:
+
+* Moving Average (MA50)
+* Moving Average (MA200)
+* Relative Strength Index (RSI)
+* Daily returns
+* Volatility
+
+The module must:
+
+* Accept a pandas DataFrame
+* Add new feature columns
+* Return the processed dataset
+
+Output:
+Full Python implementation with comments.
+
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+5.Model Design
+
+You are a deep learning engineer.
+
+Design an LSTM neural network for stock price prediction.
+
+Requirements:
+
+* Input layer for time series data
+* Two LSTM layers
+* Dropout layers for regularization
+* Dense output layer
+* Use Adam optimizer
+* Use Mean Squared Error loss
+
+Output:
+Provide Python code using TensorFlow/Keras.
+Explain each layer in the architecture.
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+6.Model Training Script
+
+You are a machine learning engineer.
+
+Write a Python script called train_model.py.
+
+The script must:
+
+* Load the preprocessed dataset
+* Train the LSTM model
+* Use validation data
+* Train for multiple epochs
+* Save the trained model in the models folder
+
+Add:
+
+* progress logs
+* training loss visualization
+
+Output:
+Full production-ready Python code.
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+7.Model Evaluation
+
+You are a machine learning researcher.
+
+Write a Python module called evaluate_model.py.
+
+The module must evaluate the trained model using:
+
+* RMSE
+* MAE
+* R² score
+
+Generate graphs:
+
+* predicted vs actual prices
+* error distribution
+
+Use matplotlib or plotly.
+
+Output:
+Full implementation with explanations.
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+8.Prediction Engine
+
+You are a backend AI engineer.
+
+Create a Python module called predict.py.
+
+Requirements:
+
+* Load trained LSTM model
+* Accept a stock ticker as input
+* Fetch latest data
+* Predict next day closing price
+* Determine trend direction (bullish or bearish)
+
+Return:
+Predicted price
+Trend direction
+Confidence score
+
+Output:
+Full Python code.
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+9.Streamlit Dashboard
+
+You are a full-stack AI developer.
+
+Create a Streamlit dashboard called app.py.
+
+Features:
+
+* Input field for stock ticker
+* Historical stock price chart
+* Technical indicator visualization
+* AI predicted price
+* Buy / Hold / Sell recommendation
+
+Use Plotly for interactive charts.
+
+Output:
+Complete Streamlit application code.
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+10.Production Packaging
+
+You are a DevOps engineer.
+
+Prepare the project for deployment.
+
+Create:
+
+* requirements.txt
+* README.md
+* instructions to run the system
+* instructions to launch the Streamlit dashboard
+* instructions to retrain the model
+
+Ensure the project can run locally using:
+
+pip install -r requirements.txt
+streamlit run dashboard/app.py
+
+
+
+
